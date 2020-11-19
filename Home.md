@@ -2,5 +2,8 @@
 
 Welcome to the LIGGGHTS Flexible Fibers wiki!
 
-## Section test
+## Commands
 
+[bond_style](bond_gran.md)
+
+[bond_coeff](bond_gran.md)
