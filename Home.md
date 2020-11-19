@@ -4,6 +4,6 @@ Welcome to the LIGGGHTS Flexible Fibers wiki!
 
 ## Commands
 
-[bond_style](bond_gran.md)
+[bond_style](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/bond_gran)
 
-[bond_coeff](bond_gran.md)
+[bond_coeff](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/bond_gran)
