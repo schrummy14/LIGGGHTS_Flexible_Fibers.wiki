@@ -2,14 +2,10 @@
 
 Welcome to the LIGGGHTS Flexible Fibers wiki!
 
-## Commands
+This is a work in progress and will take quite some time to be up to date.
 
-[atom_style](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/atom_style)
+Any help is appreciated...
 
-[bond_style](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/bond_style)
+[How to Install](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/how_to_install)
 
-[bond_coeff](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/bond_coeff)
-
-## Fixes
-
-## Computes
+[Commands](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/commands)
