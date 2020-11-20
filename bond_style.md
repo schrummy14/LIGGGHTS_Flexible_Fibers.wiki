@@ -12,6 +12,6 @@ bond_style harmonic
 
 ### Available Styles
 
-[gran](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/bond_gran),
+[gran](bond_gran),
 harmonic,
 hybrid
