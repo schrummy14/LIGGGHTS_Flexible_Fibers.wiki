@@ -28,6 +28,4 @@ This is a beta version... Be Carefull...
 
 The *gran* bond style uses the following force and moment equation
 
-![bond equation](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/equations/bond_gran_1.jpg "Equation")
-
 ![bond equation](equations/bond_gran_1.jpg "Equation")

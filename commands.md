@@ -2,6 +2,8 @@
 
 ## Commands
 
+[test_bond_gran](bond_gran.md)
+
 [atom_modify](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/not_done_yet)
 [atom_style](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/atom_style)
 [bond_coeff](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/bond_coeff)
