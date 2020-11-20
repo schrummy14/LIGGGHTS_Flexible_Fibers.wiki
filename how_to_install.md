@@ -2,7 +2,13 @@
 
 ## How to install LIGGGHTS
 
-### Linux/ Ubuntu
+---
+
+## Linux
+
+---
+
+### Ubuntu
 
 1) Install Packages
 
@@ -29,6 +35,24 @@ make -j4 auto
 sudo ln -s ~/where/you/installed/liggghts/src/lmp_auto /usr/local/bin/liggghts_bonds
 ```
 
-### Windows/WSL
+5) Run the test suite
 
-### Windows Native
+```text
+cd ..
+cd test_suite
+python3 testAll.py
+```
+
+---
+
+## Windows
+
+---
+
+### WSL
+
+This should be the same as the distribution inside the WSL
+
+### Native
+
+This is can be fun...

@@ -20,9 +20,13 @@ bond_coeff 1 1.0 0.0 1.5e9 1.0e9 2 0.0 0.01 0.0 1 1.5e6 1.0e6
 bond_coeff 1 1.0 0.0 1.5e9 1.0e9 2 0.0 0.01 0.0 5 1.5e6 1.0e6
 ```
 
+---
+
 ### Warning
 
 This is a beta version... Be Carefull...
+
+---
 
 ### Description
 
@@ -50,7 +54,7 @@ fix ftca all property/global thermalCapacity peratomtype 10.
 fix heattransfer all heat/gran initial_temperature 300.
 ```
 
-The following coeffectients must be defined for each bond type via the [bond_coeff](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/bond_coeff) command as in the examples shown above, or in the data file or restart files read by the [read_data](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/not_done_yet) or [read_restart](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/not_done_yet) commands:
+The following coeffectients must be defined for each bond type via the [bond_coeff](bond_coeff) command as in the examples shown above, or in the data file or restart files read by the [read_data](not_done_yet) or [read_restart](not_done_yet) commands:
 
 * *ro* is the percentage of the outer radius of the bond in respect to the atom radius and takes values between 0 and 1.0
 * *ri* is the percentage of the inner radius of the bond in respect to the atom radius and takes values between 0 and 1.0 and must be less than *ro*
@@ -63,12 +67,12 @@ The following coeffectients must be defined for each bond type via the [bond_coe
 
 ## Restrictions
 
-This bond style can only be used if LIGGGHTS(R)-PUBLIC was built with the MOLECULAR package (which it is by default). See the [How to Install](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/how_to_install) section for more info on packages.
+This bond style can only be used if LIGGGHTS(R)-PUBLIC was built with the MOLECULAR package (which it is by default). See the [How to Install](how_to_install) section for more info on packages.
 
 ## Related Commands
 
-[bond_coeff](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/bond_coeff)
-[delete_bonds](https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers/wiki/not_done_yet)
+[bond_coeff](bond_coeff)
+[delete_bonds](not_done_yet)
 
 ### Defaults
 
