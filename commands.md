@@ -2,7 +2,7 @@
 
 ## Commands
 
-[atom_modify](not_done_yet)
+[atom_modify](atom_modify)
 [atom_style](atom_style)
 [bond_coeff](bond_coeff)
 [bond_style](bond_style)
@@ -26,7 +26,7 @@
 [dump](not_done_yet)
 [dump_modify](not_done_yet)
 [echo](not_done_yet)
-[fix](not_done_yet)
+[fix](fix)
 [fix_modify](not_done_yet)
 [group](not_done_yet)
 

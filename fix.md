@@ -1,6 +1,6 @@
 # LIGGGHTS Flexible Fibers
 
-## fix command
+## Fix Command
 
 ### Syntax
 
