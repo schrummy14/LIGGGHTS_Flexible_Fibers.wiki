@@ -1,5 +1,9 @@
 # LIGGGHTS Flexible Fibers
 
+[Home](Home)
+
+[Commands](commands)
+
 ## How to install LIGGGHTS
 
 ---

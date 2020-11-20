@@ -1,5 +1,7 @@
 # LIGGGHTS Flexible Fibers
 
+[Home](Home)
+
 ## Commands
 
 [atom_modify](atom_modify)
@@ -86,6 +88,8 @@
 
 ## Bond Style Potentials
 
+See the [bond_style](bond_style) command for an overview of bond potentials. Click on the style itself for a full description:
+
 [gran](bond_gran)
 [harmonic](not_done_yet)
 [hybrid](not_done_yet)
@@ -153,7 +157,7 @@ none
 
 [adapt](not_done_yet)
 [addforce](not_done_yet)
-[airdrag](not_done_yet)
+[airdrag](fix_airdrag)
 
 [ave/atom](not_done_yet)
 [ave/correlate](not_done_yet)

@@ -1,5 +1,9 @@
 # LIGGGHTS Flexible Fibers
 
+[Home](Home)
+
+[Commands](commands)
+
 ## Bond Style Gran Command
 
 ### Syntax
@@ -53,6 +57,8 @@ fix ftco all property/global thermalConductivity peratomtype 5.
 fix ftca all property/global thermalCapacity peratomtype 10.
 fix heattransfer all heat/gran initial_temperature 300.
 ```
+
+Break styles 4 and 5 are *soft* break methods in which the bond does not break until the two atoms have seperated completly allowing for heavily overlapped atoms that were bonded to break without exploding. Both styles reset the bond length between the atoms to the distance at which the bond broke and provides a normal force to seperate the two atoms. Break style 4 simply uses 1% of the origianl normal stiffness while break style 5 uses the hertzian contact law . 
 
 The following coeffectients must be defined for each bond type via the [bond_coeff](bond_coeff) command as in the examples shown above, or in the data file or restart files read by the [read_data](not_done_yet) or [read_restart](not_done_yet) commands:
 
