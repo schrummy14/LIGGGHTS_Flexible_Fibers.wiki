@@ -80,8 +80,8 @@ origianl normal stiffness while break style 5 uses the hertzian contact law .
 
 The following coeffectients must be defined for each bond type via the
 [bond_coeff](bond_coeff) command as in the examples shown above, or in the
-data file or restart files read by the [read_data](not_done_yet) or
-[read_restart](not_done_yet) commands:
+data file or restart files read by the [read_data](read_data) or
+[read_restart](read_restart) commands:
 
 * *ro* is the percentage of the outer radius of the bond in respect to the
 atom radius and takes values between 0 and 1.0
@@ -110,7 +110,7 @@ MOLECULAR package (which it is by default). See the
 ## Related Commands
 
 [bond_coeff](bond_coeff)
-[delete_bonds](not_done_yet)
+[delete_bonds](delete_bonds)
 
 ### Defaults
 

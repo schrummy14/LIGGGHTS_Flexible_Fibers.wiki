@@ -14,7 +14,7 @@
 
 This tutorial simulates the cantilever beam test of a fiber. A fiber with
 diameter 2.83 mm and length of 150 mm, is fixed on the left side using a
-[fix frozen](not_done_yet) command, while the other end is displaced downwards
+[fix frozen](fix_freeze) command, while the other end is displaced downwards
 to ??? mm at ??? mm/s.
 
 ![Cantiliver Beam Before Deflection](images/tutorial_bond_single_cantileverBeam_1.png "Cantiliver_Beam_1")

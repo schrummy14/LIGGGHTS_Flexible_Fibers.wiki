@@ -55,11 +55,11 @@ This fix is NOT a subsitute for a true CFD simulation.
 ### Restart, fix_modify, output, run start/stop, minimize info
 
 No information about this fix is written to
-[binary restart files](not_done_yet). None of the [fix_modify](not_done_yet)
+[binary restart files](restart). None of the [fix_modify](fix_modify)
 options are relevant to this fix. No global or per-atom quantities are stored
-by this fix for access by various [output commands](not_done_yet). No
+by this fix for access by various [output commands](dump). No
 parameter of this fix can be used with the start/stop keywords of the
-[run](not_done_yet) command.
+[run](run) command.
 
 The forces due to this fix are imposed during an energy minimization, invoked
 by the minimize command. This fix should only be used with damped dynamics
@@ -72,7 +72,7 @@ None
 
 ### Related Commands
 
-[fix viscous](not_done_yet)
+[fix viscous](fix_viscous)
 
 #### Defaults
 

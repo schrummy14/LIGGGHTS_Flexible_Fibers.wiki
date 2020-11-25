@@ -192,7 +192,7 @@ Click on the style itself for a full description:
 * [enforce2d](not_done_yet)
 * [external](not_done_yet)
 
-* [freeze](not_done_yet)
+* [freeze](fix_freeze)
 * [gravity](not_done_yet)
 * [heat/gran/conduction](not_done_yet)
 

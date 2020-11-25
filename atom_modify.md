@@ -102,7 +102,7 @@ file will also typically change if sorting is enabled.
 ### Restrictions
 
 The map keyword can only be used before the simulation box is defined by a
-[read_data](not_done_yet) or [create_box](not_done_yet) command.
+[read_data](read_data) or [create_box](create_box) command.
 
 The *first* and *sort* options cannot be used together. Since sorting is on by
 default, it will be turned off if the *first* keyword is used with a group-ID
