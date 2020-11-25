@@ -2,6 +2,4 @@
 
 [Home](Home)
 
-[Commands](commands)
-
 Not Done Yet...
