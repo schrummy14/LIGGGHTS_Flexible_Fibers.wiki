@@ -77,7 +77,7 @@ use of packages.
 ## Additional Flags
 
 Additional flags can be used to look at additional debug information or to
-change how certain models work. These flags showed be added to your user
+change how certain models work. These flags should be added to your user
 created Makefile (Makefile.user) located in src/MAKE.
 
 There is a location for additional pre-processor flags located near the end of the user generated Makefile, under the section *LIGGGHTS pre-processor flags*.
