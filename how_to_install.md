@@ -18,32 +18,32 @@ Multiple steps need to be carried out to install LIGGGHTS(R)
 
 #### Ubuntu
 
-1) Install Packages
+* 1) Install Packages
 
 ```text
 sudo apt-get install build-essential libopenmpi-dev libvtk7-dev
 ```
 
-2) Clone the repository
+* 2) Clone the repository
 
 ```text
 git clone https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers
 ```
 
-3) Make the package
+* 3) Make the package
 
 ```text
 cd src
 make -j4 auto
 ```
 
-4) Create a symbolic link
+* 4) Create a symbolic link
 
 ```text
 sudo ln -s ~/where/you/installed/liggghts/src/lmp_auto /usr/local/bin/liggghts_bonds
 ```
 
-5) Run the test suite (The "bond break" test may fail and this is ok as it is
+* 5) Run the test suite (The "bond break" test may fail and this is ok as it is
 experimental)
 
 ```text
