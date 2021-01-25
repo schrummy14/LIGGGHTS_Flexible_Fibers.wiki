@@ -8,66 +8,15 @@
 
 ## How to install LIGGGHTS
 
-Multiple steps need to be carried out to install LIGGGHTS(R)
+Multiple steps need to be carried out to install LIGGGHTS(R).
 
----
+How LIGGGHTS is installed will be greatly effected by your OS.
 
-### Linux
+Please find the os-specific install instructions below.
 
----
-
-#### Ubuntu
-
-* 1) Install Packages
-
-```text
-sudo apt-get install build-essential libopenmpi-dev libvtk7-dev
-```
-
-* 2) Clone the repository
-
-```text
-git clone https://github.com/schrummy14/LIGGGHTS_Flexible_Fibers
-```
-
-* 3) Make the package
-
-```text
-cd src
-make -j4 auto
-```
-
-* 4) Create a symbolic link
-
-```text
-sudo ln -s ~/where/you/installed/liggghts/src/lmp_auto /usr/local/bin/liggghts_bonds
-```
-
-* 5) Run the test suite (The "bond break" test may fail and this is ok as it is
-experimental)
-
-```text
-cd ..
-cd test_suite
-python3 testAll.py
-```
-
----
-
-### Windows
-
----
-
-#### WSL
-
-This should be the same as the distribution inside the WSL. To create the wsl
-enviroment, please see
-[wsl install guide](https://docs.microsoft.com/en-us/windows/wsl/install-win10#manual-installation-steps)
-to first turn on wsl2. Then install Ubuntu from the Microsoft Window's Store.
-
-#### Native
-
-This is can be fun...
+* [Linux](how_to_install_linux)
+* [Windows](how_to_install_windows)
+* [Spack Installer](how_to_install_spack)
 
 ## Packages
 
