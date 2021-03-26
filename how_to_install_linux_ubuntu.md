@@ -10,7 +10,7 @@
 
 ## How to Install LIGGGHTS on Ubuntu
 
-* Install Packages
+* Install Packages (You may want to check if vtk6 is installed already)
 
 ```text
 sudo apt-get install build-essential libopenmpi-dev libvtk7-dev
