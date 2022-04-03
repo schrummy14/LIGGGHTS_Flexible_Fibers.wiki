@@ -28,7 +28,7 @@ bond_coeff 1 1.0 0.0 1.5e9 1.0e9 2 0.0 0.01 0.0 5 1.5e6 1.0e6
 
 ### Warning
 
-This is a beta version... Be Carefull...
+This is a beta version... Be Careful...
 
 ---
 
