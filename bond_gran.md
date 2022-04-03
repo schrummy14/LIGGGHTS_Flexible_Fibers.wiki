@@ -54,13 +54,13 @@ The bond *gran* model offers five break styles. The simple break style
 (Break_Style 1) looks at the distance between two spheres and if the distance
 is greater than 2*r_break, the bond is considered to be broken. The next
 method (Break_Style 2) checks the maximum stress inside the bond. If the
-stress is greater than a critcal stress, the bond breaks. The user needs to
+stress is greater than a critical stress, the bond breaks. The user needs to
 supply the critical normal stress (Pa) and the critical tangential stress
 (Pa). The maximum stress is calculated as follows.
 
 ![bond equation](equations/bond_gran_4.jpg "Equation")
 
-The thrid break style (Break_Style 3) expands on the stress dependent method
+The third break style (Break_Style 3) expands on the stress dependent method
 by looking at the average temperature between the two bonded spheres. If this
 average temperature is greater than a critical temperature, the bond breaks.
 The user must also add the following fixes to use this break style.
@@ -72,13 +72,13 @@ fix heattransfer all heat/gran initial_temperature 300.
 ```
 
 Break styles 4 and 5 are *soft* break methods in which the bond does not break
-until the two atoms have seperated completly allowing for heavily overlapped
+until the two atoms have separated completely allowing for heavily overlapped
 atoms that were bonded to break without exploding. Both styles reset the bond
 length between the atoms to the distance at which the bond broke and provides
-a normal force to seperate the two atoms. Break style 4 simply uses 1% of the
-origianl normal stiffness while break style 5 uses the hertzian contact law .
+a normal force to separated the two atoms. Break style 4 simply uses 1% of the
+original normal stiffness while break style 5 uses the hertzian contact law .
 
-The following coeffectients must be defined for each bond type via the
+The following coefficients must be defined for each bond type via the
 [bond_coeff](bond_coeff) command as in the examples shown above, or in the
 data file or restart files read by the [read_data](read_data) or
 [read_restart](read_restart) commands:
@@ -93,8 +93,8 @@ atom radius and takes values between 0 and 1.0 and must be less than *ro*
 values of 0 (no damping), 1 (linear damping), or 2 (nonlinear damping)
 * *damp_val(s)* is the bond coefficients. For damp_type 0, the user must still
 set a value but it will not be used. For damp_type 1 a single damping
-coefficent is used and takes values greater than 0.0. For damp_type 2 three
-damping coefficeints must be provided.
+coefficient is used and takes values greater than 0.0. For damp_type 2 three
+damping coefficients must be provided.
 * *break_type* is the type of breaking to be used in the simulation and takes
 values 0 or 1 or 2 or 3 or 4 or 5.
 * *break_val(s)* are the coefficients to be used with a break_type. For
@@ -103,8 +103,8 @@ must be provided. For break_type 3 three values must be provided.
 
 ## Experimental Features
 
-A fix for accurate normal stifness values has been added when using *smooth*
-fibers. This fix can be applied by adding the additional define durring the
+A fix for accurate normal stiffness values has been added when using *smooth*
+fibers. This fix can be applied by adding the additional define during the
 building process (See the [how to install](how_to_install#-Additional-Flags) section for more
 info):
 
